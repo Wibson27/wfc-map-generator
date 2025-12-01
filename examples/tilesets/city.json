@@ -1,0 +1,47 @@
+{
+  "name": "City",
+  "tiles": [
+    {
+      "id": 0,
+      "name": "Road",
+      "color": [64, 64, 64],
+      "weight": 0.6
+    },
+    {
+      "id": 1,
+      "name": "Building",
+      "color": [139, 69, 19],
+      "weight": 0.8
+    },
+    {
+      "id": 2,
+      "name": "Park",
+      "color": [34, 139, 34],
+      "weight": 0.4
+    },
+    {
+      "id": 3,
+      "name": "Water",
+      "color": [0, 105, 148],
+      "weight": 0.2
+    },
+    {
+      "id": 4,
+      "name": "Sidewalk",
+      "color": [128, 128, 128],
+      "weight": 0.7
+    }
+  ],
+  "rules": [
+    {"tile1": "Road", "tile2": "Road", "type": "symmetric"},
+    {"tile1": "Building", "tile2": "Building", "type": "symmetric"},
+    {"tile1": "Park", "tile2": "Park", "type": "symmetric"},
+    {"tile1": "Water", "tile2": "Water", "type": "symmetric"},
+    {"tile1": "Sidewalk", "tile2": "Sidewalk", "type": "symmetric"},
+    {"tile1": "Road", "tile2": "Sidewalk", "type": "symmetric"},
+    {"tile1": "Sidewalk", "tile2": "Building", "type": "symmetric"},
+    {"tile1": "Building", "tile2": "Park", "type": "symmetric"},
+    {"tile1": "Park", "tile2": "Water", "type": "symmetric"},
+    {"tile1": "Park", "tile2": "Sidewalk", "type": "symmetric"}
+  ]
+}

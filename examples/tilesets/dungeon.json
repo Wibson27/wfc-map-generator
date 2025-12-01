@@ -1,0 +1,40 @@
+{
+  "name": "Dungeon",
+  "tiles": [
+    {
+      "id": 0,
+      "name": "Floor",
+      "color": [139, 90, 43],
+      "weight": 1.0
+    },
+    {
+      "id": 1,
+      "name": "Wall",
+      "color": [64, 64, 64],
+      "weight": 0.6
+    },
+    {
+      "id": 2,
+      "name": "Door",
+      "color": [139, 69, 19],
+      "weight": 0.2
+    },
+    {
+      "id": 3,
+      "name": "Corridor",
+      "color": [120, 80, 40],
+      "weight": 0.5
+    }
+  ],
+  "rules": [
+    {"tile1": "Floor", "tile2": "Floor", "type": "symmetric"},
+    {"tile1": "Wall", "tile2": "Wall", "type": "symmetric"},
+    {"tile1": "Corridor", "tile2": "Corridor", "type": "symmetric"},
+    {"tile1": "Floor", "tile2": "Wall", "type": "symmetric"},
+    {"tile1": "Corridor", "tile2": "Wall", "type": "symmetric"},
+    {"tile1": "Corridor", "tile2": "Floor", "type": "symmetric"},
+    {"tile1": "Wall", "tile2": "Door", "type": "symmetric"},
+    {"tile1": "Door", "tile2": "Floor", "type": "symmetric"},
+    {"tile1": "Door", "tile2": "Corridor", "type": "symmetric"}
+  ]
+}
